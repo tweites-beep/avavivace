@@ -991,7 +991,7 @@ function callAvaAnalysis(localData, callback){
     content:[
       {
         type:'text',
-        text: 'You are Ava\'vaci, a viral content intelligence engine for Instagram Reels. Analyze this video for viral potential and provide a detailed breakdown.\n\nVideo info:\n- Filename: '+localData.filename+'\n- Duration: '+durationStr+'\n- Industry: '+industry+'\n- File size: '+(localData.size/1024/1024).toFixed(1)+'MB\n\nAnalyze the provided video frames for:\n1. VIRAL SCORE (0-100)\n2. PACING (cuts per minute estimate, rhythm)\n3. COLOR PALETTE (dominant colors, mood)\n4. HOOK ANALYSIS (first 3 seconds strategy)\n5. ENERGY & CADENCE (high/medium/low energy, speaking pace)\n6. VISUAL STORYTELLING (how the story arc works)\n7. WHAT MAKES IT VIRAL (specific mechanics)\n\nThen create a CUSTOM AVATAR PROMPT for the user\'s brand in the '+industry+' space. The avatar is named Amara — a luxury, polished, confident woman. The prompt should direct how to recreate the viral energy of this Reel but for Amara\'s brand. Include: setting/location, wardrobe, lighting, opening hook line, pacing direction, color mood, and call to action style.\n\nRespond ONLY in this exact JSON format with no markdown:\n{\n  "viralScore": 85,\n  "verdict": "Short punchy verdict 6-8 words",\n  "summary": "2-3 sentence analysis summary",\n  "badge": "🔥 High Potential",\n  "metrics": [\n    {"label":"Pacing","value":"Fast","score":85,"color":"#c9a84c"},\n    {"label":"Hook Strength","value":"Strong","score":90,"color":"#4ecdc4"},\n    {"label":"Visual Energy","value":"High","score":80,"color":"#a78bfa"},\n    {"label":"Story Arc","value":"Clear","score":75,"color":"#ff6b6b"}\n  ],\n  "sections": [\n    {"icon":"⚡","color":"rgba(201,168,76,.15)","iconColor":"#c9a84c","title":"Hook & Opening","content":"Detailed analysis...","tags":["tag1","tag2"]},\n    {"icon":"🎨","color":"rgba(78,205,196,.1)","iconColor":"#4ecdc4","title":"Color & Visual Mood","content":"Detailed analysis...","colors":["#hex1","#hex2","#hex3"]},\n    {"icon":"✂️","color":"rgba(167,139,250,.1)","iconColor":"#a78bfa","title":"Pacing & Cuts","content":"Detailed analysis...","tags":["tag1","tag2"]},\n    {"icon":"🔥","color":"rgba(255,107,107,.1)","iconColor":"#ff6b6b","title":"Viral Mechanics","content":"Detailed analysis...","tags":["tag1","tag2"]}\n  ],\n  "avatarPrompt": "Full detailed avatar prompt for Amara here. Multiple paragraphs. Very specific about visuals, energy, pacing, hook, wardrobe, setting, lighting, and brand voice for the '+industry+' space."\n}'
+        text: 'You are Ava\'vaci, a viral content intelligence engine for Instagram Reels. Analyze this video for viral potential and provide a detailed breakdown.\n\nVideo info:\n- Filename: '+localData.filename+'\n- Duration: '+durationStr+'\n- Industry: '+industry+'\n- File size: '+(localData.size/1024/1024).toFixed(1)+'MB\n\nAnalyze the provided video frames for:\n1. VIRAL SCORE (0-100)\n2. PACING (cuts per minute estimate, rhythm)\n3. COLOR PALETTE (dominant colors, mood)\n4. HOOK ANALYSIS (first 3 seconds strategy)\n5. ENERGY & CADENCE (high/medium/low energy, speaking pace)\n6. VISUAL STORYTELLING (how the story arc works)\n7. WHAT MAKES IT VIRAL (specific mechanics)\n8. VIRALITY IMPROVEMENTS (5 specific actionable ways to boost performance)\n9. FULL RECREATION BLUEPRINT (exact shot type, camera movement, lighting, music genre, BPM, 3 specific song/sound suggestions, editing rhythm, color grade, text overlay style, opening 3 seconds direction)\n\nThen create a CUSTOM AVATAR PROMPT for the user\'s brand in the '+industry+' space. The avatar is named Amara — a luxury, polished, confident woman. Weave the recreation blueprint naturally into the prompt. Be extremely specific about: setting/location, wardrobe, lighting, opening hook line (write the actual words), pacing direction, color mood, music suggestion, editing style, and call to action style.\n\nRespond ONLY in this exact JSON format with no markdown:\n{\n  "viralScore": 85,\n  "verdict": "Short punchy verdict 6-8 words",\n  "summary": "2-3 sentence analysis summary",\n  "badge": "🔥 High Potential",\n  "metrics": [\n    {"label":"Pacing","value":"Fast","score":85,"color":"#c9a84c"},\n    {"label":"Hook Strength","value":"Strong","score":90,"color":"#4ecdc4"},\n    {"label":"Visual Energy","value":"High","score":80,"color":"#a78bfa"},\n    {"label":"Story Arc","value":"Clear","score":75,"color":"#ff6b6b"}\n  ],\n  "sections": [\n    {"icon":"⚡","color":"rgba(201,168,76,.15)","iconColor":"#c9a84c","title":"Hook & Opening","content":"Detailed analysis...","tags":["tag1","tag2"]},\n    {"icon":"🎨","color":"rgba(78,205,196,.1)","iconColor":"#4ecdc4","title":"Color & Visual Mood","content":"Detailed analysis...","colors":["#hex1","#hex2","#hex3"]},\n    {"icon":"✂️","color":"rgba(167,139,250,.1)","iconColor":"#a78bfa","title":"Pacing & Cuts","content":"Detailed analysis...","tags":["tag1","tag2"]},\n    {"icon":"🔥","color":"rgba(255,107,107,.1)","iconColor":"#ff6b6b","title":"Viral Mechanics","content":"Detailed analysis...","tags":["tag1","tag2"]}\n  ],\n  "viralityImprovements": [\n    {"tip":"Specific actionable improvement 1 — be direct and precise","impact":"High"},\n    {"tip":"Specific actionable improvement 2","impact":"High"},\n    {"tip":"Specific actionable improvement 3","impact":"Medium"},\n    {"tip":"Specific actionable improvement 4","impact":"Medium"},\n    {"tip":"Specific actionable improvement 5","impact":"Low"}\n  ],\n  "recreationBlueprint": {\n    "shotType":"e.g. Medium close-up, slightly low angle",\n    "cameraMovement":"e.g. Slow push in on hook, static for key statements",\n    "lighting":"e.g. Warm key light from left, soft fill right, no harsh shadows",\n    "setting":"e.g. Minimal interior, warm neutrals, one strong architectural element",\n    "editing":"e.g. Hard cut every 2-3 seconds on beat, j-cuts on dialogue transitions",\n    "musicGenre":"e.g. Aspirational R&B or cinematic hip hop",\n    "musicMood":"e.g. Confident, luxury, forward-moving energy",\n    "bpm":"e.g. 95-105 BPM",\n    "specificSongs":["Specific song or sound name 1","Specific song or sound name 2","Specific song or sound name 3"],\n    "openingSeconds":"Exact direction for first 3 seconds — be very specific",\n    "textOverlays":"e.g. Bold single-word impact slams, white sans-serif, bottom third only",\n    "colorGrade":"e.g. Warm tones, lifted shadows, slightly desaturated highlights, golden hour feel"\n  },\n  "avatarPrompt": "Full detailed Amara avatar prompt here. Multiple paragraphs. Weave in the recreation blueprint naturally. Write the actual opening hook words she says. Extremely specific about every visual, audio, and brand element for the '+industry+' space. This should read like a professional video director brief."\n}'
       },
       ...localData.frames.slice(0,3).map(function(f){
         return {type:'image',source:{type:'base64',media_type:'image/jpeg',data:f}};
@@ -1053,7 +1053,28 @@ function getFallbackAnalysis(localData, industry){
         content:'The content leverages relatability + aspiration — a proven combination in the '+industry+' space. The ending creates an implicit CTA through emotional resolution.',
         tags:['Aspiration + Relatability','Emotional Arc','Implicit CTA']}
     ],
-    avatarPrompt: 'AMARA · '+industry.toUpperCase()+' VIRAL REEL PROMPT\n\nSetting: A beautifully appointed interior space — think warm neutrals, gold accents, soft natural light flooding from one side. Amara is positioned slightly off-center, creating visual tension.\n\nWardrobe: Elevated minimalism. A structured blazer or silk top in ivory, champagne, or warm camel tones. Subtle gold jewelry. Hair is polished — either sleek or softly styled. Nothing distracting.\n\nLighting: Warm, directional. Single key light from the left creating depth. Slight glow on skin. No harsh shadows.\n\nOpening Hook (first 3 seconds): Amara looks directly into camera with confidence — no smile yet — and says: "The one thing stopping your brand from going viral isn\'t your content." Pause. Then the smile.\n\nPacing: Medium to fast. Each cut lands on a beat. No dead air. Amara moves naturally between positions — seated to standing, or moving through a space.\n\nColor Mood: Warm gold and ivory tones throughout. Color grade is slightly desaturated with lifted shadows — premium, not harsh.\n\nBrand Voice: Direct. Authoritative. Warm but not soft. Amara knows something you need to know.\n\nCall to Action Style: Implicit — end on a statement that creates a question in the viewer\'s mind, not a direct "follow me." Something like: "Your avatar already knows." Hold eye contact. Cut.'
+    avatarPrompt: 'AMARA · '+industry.toUpperCase()+' VIRAL REEL PROMPT\n\nSetting: A beautifully appointed interior space — think warm neutrals, gold accents, soft natural light flooding from one side. Amara is positioned slightly off-center, creating visual tension.\n\nWardrobe: Elevated minimalism. A structured blazer or silk top in ivory, champagne, or warm camel tones. Subtle gold jewelry. Hair is polished — either sleek or softly styled. Nothing distracting.\n\nLighting: Warm, directional. Single key light from the left creating depth. Slight glow on skin. No harsh shadows.\n\nOpening Hook (first 3 seconds): Amara looks directly into camera with confidence — no smile yet — and says: "The one thing stopping your brand from going viral isn\'t your content." Pause. Then the smile.\n\nPacing: Medium to fast. Each cut lands on a beat. No dead air. Amara moves naturally between positions — seated to standing, or moving through a space.\n\nColor Mood: Warm gold and ivory tones throughout. Color grade is slightly desaturated with lifted shadows — premium, not harsh.\n\nMusic: Aspirational R&B at 98 BPM. Try "Superstar" by Lupe Fiasco, "Best Part" by Daniel Caesar, or search Instagram Reels sounds tagged "luxury motivational."\n\nBrand Voice: Direct. Authoritative. Warm but not soft. Amara knows something you need to know.\n\nCall to Action Style: Implicit — end on a statement that creates a question in the viewer\'s mind. Something like: "Your avatar already knows." Hold eye contact. Cut.',
+    viralityImprovements:[
+      {tip:'Open with a pattern interrupt in the first 1.5 seconds — a bold statement, unexpected visual, or direct challenge to the viewer\'s assumption.',impact:'High'},
+      {tip:'Add captions. 85% of Instagram videos are watched without sound. Captions keep viewers watching and boost completion rate significantly.',impact:'High'},
+      {tip:'End with an open loop — a question or incomplete thought that compels viewers to comment, which signals the algorithm to push the content.',impact:'Medium'},
+      {tip:'Keep total duration under 30 seconds for maximum loop plays. Each replay counts as a view and dramatically boosts reach.',impact:'Medium'},
+      {tip:'Post between 7-9am or 6-9pm in your audience\'s timezone. Engagement velocity in the first 30 minutes determines algorithmic distribution.',impact:'Low'}
+    ],
+    recreationBlueprint:{
+      shotType:'Medium close-up, slightly below eye level to convey authority',
+      cameraMovement:'Slow push in during opening hook, static for key statements',
+      lighting:'Warm key light from left at 45°, soft bounce fill from right, no overhead',
+      setting:'Minimal interior — warm neutral wall, one gold or architectural accent element',
+      editing:'Hard cut every 2-3 seconds on beat. J-cuts on spoken transitions.',
+      musicGenre:'Aspirational R&B or cinematic hip hop',
+      musicMood:'Confident, luxury, forward momentum',
+      bpm:'95-105 BPM',
+      specificSongs:['Daniel Caesar - Best Part (slowed)','SZA - Good Days instrumental','Search: "luxury brand motivation" in Instagram Reels sounds'],
+      openingSeconds:'Direct eye contact, no smile, deliver the hook line before the beat drops. Let there be one beat of silence before speaking.',
+      textOverlays:'Single bold word slams in white sans-serif, bottom third only, appear on cut',
+      colorGrade:'Warm tones, lifted shadows, slightly desaturated highlights, golden hour feel'
+    }
   };
 }
 
@@ -1108,6 +1129,58 @@ function displayResults(report){
       tagsHTML+colorsHTML;
     ss.appendChild(div);
   });
+
+  // Virality Improvements
+  if(report.viralityImprovements && report.viralityImprovements.length){
+    var impDiv = document.createElement('div');
+    impDiv.className = 'analysis-section';
+    var impHTML = '<div class="as-header"><div class="as-icon" style="background:rgba(78,205,196,.12)"><span style="font-size:1rem">📈</span></div><div class="as-title">How To Boost Virality</div></div>';
+    impHTML += '<div style="display:flex;flex-direction:column;gap:10px;margin-top:4px">';
+    report.viralityImprovements.forEach(function(imp){
+      var impactColor = imp.impact==='High' ? '#4ecdc4' : imp.impact==='Medium' ? '#c9a84c' : '#6b7a8d';
+      impHTML += '<div style="display:flex;align-items:flex-start;gap:12px;padding:10px 14px;background:rgba(255,255,255,.03);border-radius:4px;border-left:2px solid '+impactColor+'">'+
+        '<span style="font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:'+impactColor+';padding-top:2px;flex-shrink:0">'+imp.impact+'</span>'+
+        '<span style="font-size:.82rem;color:var(--text);line-height:1.6">'+imp.tip+'</span>'+
+      '</div>';
+    });
+    impHTML += '</div>';
+    impDiv.innerHTML = impHTML;
+    ss.appendChild(impDiv);
+  }
+
+  // Recreation Blueprint
+  if(report.recreationBlueprint){
+    var rb = report.recreationBlueprint;
+    var recDiv = document.createElement('div');
+    recDiv.className = 'analysis-section';
+    var recHTML = '<div class="as-header"><div class="as-icon" style="background:rgba(167,139,250,.12)"><span style="font-size:1rem">🎬</span></div><div class="as-title">Full Recreation Blueprint</div></div>';
+    recHTML += '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:4px">';
+    var fields = [
+      {icon:'📷',label:'Shot Type',val:rb.shotType},
+      {icon:'🎥',label:'Camera Movement',val:rb.cameraMovement},
+      {icon:'💡',label:'Lighting',val:rb.lighting},
+      {icon:'🏛️',label:'Setting',val:rb.setting},
+      {icon:'✂️',label:'Editing',val:rb.editing},
+      {icon:'🎵',label:'Music Genre',val:rb.musicGenre+' · '+rb.bpm},
+      {icon:'🎭',label:'Music Mood',val:rb.musicMood},
+      {icon:'🎨',label:'Color Grade',val:rb.colorGrade},
+      {icon:'💬',label:'Text Overlays',val:rb.textOverlays},
+      {icon:'⚡',label:'Opening 3 Seconds',val:rb.openingSeconds},
+    ];
+    fields.forEach(function(f){
+      if(!f.val) return;
+      recHTML += '<div style="padding:12px;background:rgba(255,255,255,.03);border-radius:4px;border:1px solid var(--border)">'+
+        '<div style="font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px">'+f.icon+' '+f.label+'</div>'+
+        '<div style="font-size:.78rem;color:var(--text);line-height:1.5">'+f.val+'</div>'+
+      '</div>';
+    });
+    recHTML += '</div>';
+    if(rb.specificSongs && rb.specificSongs.length){
+      recHTML += '<div style="margin-top:12px"><div style="font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">🎶 Suggested Sounds & Songs</div><div class="as-tags">'+rb.specificSongs.map(function(s){ return '<span class="as-tag" style="border-color:rgba(167,139,250,.3);color:#a78bfa">'+s+'</span>'; }).join('')+'</div></div>';
+    }
+    recDiv.innerHTML = recHTML;
+    ss.appendChild(recDiv);
+  }
 
   // Avatar prompt
   document.getElementById('avatarPrompt').textContent = report.avatarPrompt || '';
